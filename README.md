@@ -1,7 +1,7 @@
 # 塔塔助手更新
 
-这里供已安装 Windows 四合一助手的朋友自动获取玩法更新。
+**首次使用**　[从 Gitee 下载塔塔助手完整 ZIP（Windows 64 位）](https://gitee.com/olafifi/tata-assistant-updates/releases/download/v1.0.3/tata-assistant-windows-x64.zip)。也可以在 [Gitee 发行页](https://gitee.com/olafifi/tata-assistant-updates/releases) 查看版本说明。
 
-将收到的底包完整解压，双击「塔塔助手.exe」。助手会校验更新签名，下载所需的累计补丁，并在面板成功打开后启用新版。断网时仍可使用已安装的版本。打开面板后，四个玩法均由你手动启动。
+把整个 ZIP 解压到一个文件夹，保留同目录的 `更新源.txt`，双击 `塔塔助手.exe`。钓鱼、遗迹探险、夺金总攻和围猎均由你在面板上手动启动。
 
-`stable.json` 是签名版本清单。`patches` 存放相对首发底包的累计补丁，可以跨版本升级。首次安装需要向分享者获取底包。
+**以后更新**　每次打开助手都会从 Gitee 检查更新，验签后自动安装最新玩法。更新会保留个人设置。断网时仍可使用本机已安装的版本。
